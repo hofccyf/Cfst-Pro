@@ -1,7 +1,7 @@
-1、基于CFST开发，原版：https://github.com/XIU2/CloudflareSpeedTest
-2、支持裸IP（默认443端口）、地址+端口的各种CSV、TXT，以及导出的V2RAYN节点文件。
-3、支持修改测速地址、延迟上限、速度下限、IP纯净度检测（需注册  www.abuseipdb.com  之后填入API KEY）
-4、不符合自定义测速参数的结果不返回结果，输出结果到桌面TESTIP.CSV
+ * 1. 基于CFST开发，原版：https://github.com/XIU2/CloudflareSpeedTest
+ * 2. 支持裸IP（默认443端口）、地址+端口的各种CSV、TXT，以及导出的V2RAYN节点文件。
+ * 3. 支持修改测速地址、延迟上限、速度下限、IP纯净度检测（需注册  www.abuseipdb.com  之后填入API KEY）
+ * 4. 不符合自定义测速参数的结果不返回结果，输出结果到桌面TESTIP.CSV
 <img width="1320" height="623" alt="001" src="https://github.com/user-attachments/assets/938b8422-9b7f-4d5c-b87b-280666f253f1" />
 <img width="1124" height="439" alt="002" src="https://github.com/user-attachments/assets/32e46a8a-86b3-4acc-9836-84820860be40" />
 <img width="579" height="416" alt="003" src="https://github.com/user-attachments/assets/f2a7792e-eb8a-453f-a955-e38c392755f7" />
